@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manohar Traders</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f6f5;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #1b5e20, #4caf50);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+header p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    background: #145a1f;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #66bb6a;
+    transform: scale(1.05);
+}
+
+/* Sections */
+section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+/* Card */
+.card {
+    background: white;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Heading */
+h2 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+/* Product List */
+ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+ul li {
+    padding: 8px;
+    font-size: 18px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #4caf50;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #2e7d32;
+    transform: scale(1.05);
+}
+
+/* WhatsApp Floating */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+.whatsapp a {
+    background: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Footer */
+footer {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Manohar Traders</h1>
+    <p>Trusted Since 2006</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <div class="card">
+        <h2>Welcome to Manohar Traders</h2>
+        <p>Your trusted grocery partner since 2006. We provide high-quality products at reasonable prices with excellent service.</p>
+        <a href="#contact" class="btn">Contact Us</a>
+    </div>
+</section>
+
+<section id="products">
+    <div class="card">
+        <h2>Our Products</h2>
+        <p>We deal in a wide variety of grocery items:</p>
+        <ul>
+            <li>Grains & Pulses</li>
+            <li>Spices</li>
+            <li>Packaged Foods</li>
+            <li>Daily Essentials</li>
+        </ul>
+    </div>
+</section>
+
+<section id="about">
+    <div class="card">
+        <h2>About Us</h2>
+        <p>
+        Established in 2006, our grocery store has built a strong reputation as a trusted and reliable name in the community. 
+        Under the leadership of our proprietor, Mr. Sunil Khubchandani, we are committed to providing high-quality products 
+        and excellent customer service. We deal in a wide variety of grocery items, catering to both wholesale and retail customers. 
+        Our focus is on offering the best products at reasonable prices, ensuring value and satisfaction for every customer. 
+        With years of experience and a dedication to trust and quality, we continue to serve our customers with honesty and excellence.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact Us</h2>
+        <p><strong>Phone:</strong> 8815731955</p>
+        <p>For wholesale and retail inquiries, feel free to contact us anytime.</p>
+        <a href="https://wa.me/918815731955" target="_blank" class="btn">Chat on WhatsApp</a>
+    </div>
+</section>
+
+<!-- Floating WhatsApp -->
+<div class="whatsapp">
+    <a href="https://wa.me/918815731955" target="_blank">WhatsApp</a>
+</div>
+
+<footer>
+    <p>Manohar Traders | Trusted Since 2006 | Contact: 8815731955</p>
+</footer>
+
+</body>
+</html>
